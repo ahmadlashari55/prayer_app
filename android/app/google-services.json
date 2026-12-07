@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "323416973170",
+    "project_id": "prayer-app1",
+    "storage_bucket": "prayer-app1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:323416973170:android:bfe324078a0298d705c7eb",
+        "android_client_info": {
+          "package_name": "com.example.prayer_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAo6iexPybt0NoBbMgt4P9LeW7LRBvM66Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
